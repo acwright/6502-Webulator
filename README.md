@@ -9,11 +9,11 @@
 
 # 6502 WEBULATOR
 
-Web based comprehensive, cycle-accurate emulator for the [A.C. Wright 6502](https://github.com/acwright/6502-ACE) family of computer systems, built with TypeScript and Node.js.
+Web based comprehensive, cycle-accurate emulator for the [AC6502](https://github.com/acwright/6502-ACE) family of computer systems, built with TypeScript and Node.js.
 
 ## Try It NOW
 
-[https://acwright.github.io/6502-WEBULATOR/](https://acwright.github.io/6502-WEBULATOR/)
+The old address, [https://acwright.github.io/6502-WEBULATOR/](https://acwright.github.io/6502-WEBULATOR/), now redirects to the 6502 Emulator. The source below is kept for reference and is no longer deployed. `redirect/` holds the page that replaced it.
 
 ## Prerequisites
 
